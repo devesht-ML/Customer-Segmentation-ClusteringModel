@@ -1,0 +1,1 @@
+# This is my Customer segmentation model used to identify and predict the cluster to which the following people or transactions belongs using RFM(Recency,Frequency,Monetory)
